@@ -1,8 +1,8 @@
 # AI 比价雷达 · 实时行情与官方定价汇总（aiBJ）
 
-> **实时数据源**：[**aiBJ · AI比价雷达 (aibj1.cc)**](https://aibj1.cc) ｜ **最近同步**：`2026-12-16 20:11 CST`（每日自动更新）
+> **实时数据源**：[**aiBJ · AI比价雷达 (aibj1.cc)**](https://aibj1.cc) ｜ **最近同步**：`2026-12-17 14:59 CST`（每日自动更新）
 >
-> 聚合公开渠道 **AI 会员代充 / 成品号 / 接码** 实时在售行情（当前有货品目 `50` 项、在售现货 `15,585` 条）与 **2026 主流及国产官方 Coding Plan / 多模态 API 定价**。
+> 聚合公开渠道 **AI 会员代充 / 成品号 / 接码** 实时在售行情（当前有货品目 `50` 项、在售现货 `17,910` 条）与 **2026 主流及国产官方 Coding Plan / 多模态 API 定价**。
 
 ## 快速入口
 
@@ -21,41 +21,41 @@
 
 | 品牌 | 商品 | 当前最低价 | 质保最低价 | 有货报价数 | 实时比价 / AI 镜像 |
 |---|---|---:|---:|---:|---|
-| ChatGPT | **ChatGPT Plus 试用订阅** | ¥3.89 | ¥3.89 | 2318 | [查看比价](https://aibj1.cc/products/chatgpt-plus-trial) · [`.md`](https://aibj1.cc/products/md/chatgpt-plus-trial) |
-| ChatGPT | **ChatGPT Pro 100刀档 代充** | ¥580.00 | ¥93.84 | 964 | [查看比价](https://aibj1.cc/products/chatgpt-pro-100) · [`.md`](https://aibj1.cc/products/md/chatgpt-pro-100) |
-| ChatGPT | **ChatGPT Pro 200刀档 代充** | ¥594.00 | ¥594.00 | 953 | [查看比价](https://aibj1.cc/products/chatgpt-pro-200) · [`.md`](https://aibj1.cc/products/md/chatgpt-pro-200) |
-| ChatGPT | **ChatGPT Plus 正价代充** | ¥61.55 | ¥31.88 | 942 | [查看比价](https://aibj1.cc/products/chatgpt-plus) · [`.md`](https://aibj1.cc/products/md/chatgpt-plus) |
-| 其他 | **Muse AI 账号** | ¥0.11 | ¥0.17 | 710 | [查看比价](https://aibj1.cc/products/muse-account) · [`.md`](https://aibj1.cc/products/md/muse-account) |
-| ChatGPT | **ChatGPT Team / Business** | ¥8.00 | ¥6.99 | 592 | [查看比价](https://aibj1.cc/products/chatgpt-business) · [`.md`](https://aibj1.cc/products/md/chatgpt-business) |
-| ChatGPT | **Codex 额度充值** | ¥68.00 | ¥72.93 | 579 | [查看比价](https://aibj1.cc/products/codex-credit) · [`.md`](https://aibj1.cc/products/md/codex-credit) |
-| 邮箱 | **Gmail / Google 邮箱** | ¥0.38 | ¥1.75 | 565 | [查看比价](https://aibj1.cc/products/email-gmail-account) · [`.md`](https://aibj1.cc/products/md/email-gmail-account) |
-| 邮箱 | **Outlook / Hotmail 邮箱** | ¥0.02 | ¥0.07 | 520 | [查看比价](https://aibj1.cc/products/email-outlook-account) · [`.md`](https://aibj1.cc/products/md/email-outlook-account) |
-| ChatGPT | **ChatGPT Pro 500刀档 代充** | ¥1600.00 | ¥1600.00 | 482 | [查看比价](https://aibj1.cc/products/chatgpt-pro-500) · [`.md`](https://aibj1.cc/products/md/chatgpt-pro-500) |
-| ChatGPT | **ChatGPT 普号** | ¥0.02 | ¥0.02 | 452 | [查看比价](https://aibj1.cc/products/chatgpt-account) · [`.md`](https://aibj1.cc/products/md/chatgpt-account) |
-| Gemini | **Gemini Pro 充值/开通** | ¥16.88 | ¥22.00 | 381 | [查看比价](https://aibj1.cc/products/gemini-pro) · [`.md`](https://aibj1.cc/products/md/gemini-pro) |
-| 其他 | **Facebook / FB 账号** | ¥3.19 | ¥1.00 | 370 | [查看比价](https://aibj1.cc/products/facebook-account) · [`.md`](https://aibj1.cc/products/md/facebook-account) |
-| 其他 | **Telegram 账号** | ¥0.78 | — | 342 | [查看比价](https://aibj1.cc/products/telegram-account) · [`.md`](https://aibj1.cc/products/md/telegram-account) |
-| ChatGPT | **ChatGPT Go** | ¥27.50 | ¥1.00 | 340 | [查看比价](https://aibj1.cc/products/chatgpt-go) · [`.md`](https://aibj1.cc/products/md/chatgpt-go) |
-| Gemini | **Gemini Pro 成品号** | ¥29.00 | ¥31.96 | 310 | [查看比价](https://aibj1.cc/products/gemini-pro-account) · [`.md`](https://aibj1.cc/products/md/gemini-pro-account) |
-| Claude | **Claude 普号 / 兑换号** | ¥1.70 | ¥1.00 | 299 | [查看比价](https://aibj1.cc/products/claude-account) · [`.md`](https://aibj1.cc/products/md/claude-account) |
-| 接码 | **OpenAI / ChatGPT 接码** | ¥0.95 | ¥7.49 | 277 | [查看比价](https://aibj1.cc/products/chatgpt-access-service) · [`.md`](https://aibj1.cc/products/md/chatgpt-access-service) |
-| Gemini | **Google AI Ultra 5x** | ¥319.00 | ¥195.88 | 260 | [查看比价](https://aibj1.cc/products/gemini-ultra-5x) · [`.md`](https://aibj1.cc/products/md/gemini-ultra-5x) |
-| Grok | **Grok Plus** | ¥30.38 | ¥30.38 | 254 | [查看比价](https://aibj1.cc/products/grok-plus) · [`.md`](https://aibj1.cc/products/md/grok-plus) |
-| Gemini | **Gemini 普号 / 反重力资格号** | ¥7.00 | ¥14.00 | 249 | [查看比价](https://aibj1.cc/products/gemini-account) · [`.md`](https://aibj1.cc/products/md/gemini-account) |
-| Claude | **Claude Pro 成品号** | ¥138.00 | ¥152.00 | 240 | [查看比价](https://aibj1.cc/products/claude-pro-month-account) · [`.md`](https://aibj1.cc/products/md/claude-pro-month-account) |
-| 其他 | **Dreamina / 即梦** | ¥31.00 | ¥90.00 | 216 | [查看比价](https://aibj1.cc/products/dreamina-account) · [`.md`](https://aibj1.cc/products/md/dreamina-account) |
-| 其他 | **Instagram / IG 账号** | ¥4.41 | ¥3.00 | 211 | [查看比价](https://aibj1.cc/products/instagram-account) · [`.md`](https://aibj1.cc/products/md/instagram-account) |
-| Grok | **Grok Premium** | ¥40.00 | ¥60.50 | 208 | [查看比价](https://aibj1.cc/products/grok-premium) · [`.md`](https://aibj1.cc/products/md/grok-premium) |
-| 邮箱 | **其他邮箱** | ¥0.65 | ¥4.00 | 204 | [查看比价](https://aibj1.cc/products/email-other-account) · [`.md`](https://aibj1.cc/products/md/email-other-account) |
-| Gemini | **Google AI Ultra 20x** | ¥629.90 | ¥130.00 | 186 | [查看比价](https://aibj1.cc/products/gemini-ultra-20x) · [`.md`](https://aibj1.cc/products/md/gemini-ultra-20x) |
-| Claude | **Claude Max 5x 代充** | ¥720.00 | ¥720.00 | 185 | [查看比价](https://aibj1.cc/products/claude-max-5x) · [`.md`](https://aibj1.cc/products/md/claude-max-5x) |
-| 其他 | **X / 推特账号** | ¥2.13 | — | 176 | [查看比价](https://aibj1.cc/products/x-twitter-account) · [`.md`](https://aibj1.cc/products/md/x-twitter-account) |
-| Grok | **Grok Ultra** | ¥700.00 | ¥638.00 | 161 | [查看比价](https://aibj1.cc/products/grok-ultra) · [`.md`](https://aibj1.cc/products/md/grok-ultra) |
-| Claude | **Claude Max 20x 代充** | ¥1450.00 | ¥1450.00 | 147 | [查看比价](https://aibj1.cc/products/claude-pro-20x) · [`.md`](https://aibj1.cc/products/md/claude-pro-20x) |
-| Claude | **Claude Pro 代充** | ¥128.00 | ¥134.98 | 135 | [查看比价](https://aibj1.cc/products/claude-pro) · [`.md`](https://aibj1.cc/products/md/claude-pro) |
-| Grok | **Grok Super** | ¥282.00 | ¥170.00 | 129 | [查看比价](https://aibj1.cc/products/grok-plan-super) · [`.md`](https://aibj1.cc/products/md/grok-plan-super) |
-| 其他 | **CapCut 国际版账号 / Pro** | ¥2.50 | ¥2.50 | 125 | [查看比价](https://aibj1.cc/products/capcut-account) · [`.md`](https://aibj1.cc/products/md/capcut-account) |
-| 邮箱 | **iCloud 邮箱** | ¥0.02 | ¥0.02 | 104 | [查看比价](https://aibj1.cc/products/email-icloud-account) · [`.md`](https://aibj1.cc/products/md/email-icloud-account) |
+| ChatGPT | **ChatGPT Plus 试用订阅** | ¥3.94 | ¥3.94 | 2676 | [查看比价](https://aibj1.cc/products/chatgpt-plus-trial) · [`.md`](https://aibj1.cc/products/md/chatgpt-plus-trial) |
+| ChatGPT | **ChatGPT Plus 正价代充** | ¥61.55 | ¥31.88 | 1101 | [查看比价](https://aibj1.cc/products/chatgpt-plus) · [`.md`](https://aibj1.cc/products/md/chatgpt-plus) |
+| ChatGPT | **ChatGPT Pro 200刀档 代充** | ¥594.00 | ¥594.00 | 1089 | [查看比价](https://aibj1.cc/products/chatgpt-pro-200) · [`.md`](https://aibj1.cc/products/md/chatgpt-pro-200) |
+| ChatGPT | **ChatGPT Pro 100刀档 代充** | ¥580.00 | ¥93.84 | 1061 | [查看比价](https://aibj1.cc/products/chatgpt-pro-100) · [`.md`](https://aibj1.cc/products/md/chatgpt-pro-100) |
+| 其他 | **Muse AI 账号** | ¥0.09 | ¥0.33 | 784 | [查看比价](https://aibj1.cc/products/muse-account) · [`.md`](https://aibj1.cc/products/md/muse-account) |
+| 其他 | **Telegram 账号** | ¥1.36 | — | 668 | [查看比价](https://aibj1.cc/products/telegram-account) · [`.md`](https://aibj1.cc/products/md/telegram-account) |
+| 其他 | **Facebook / FB 账号** | ¥6.48 | ¥1.00 | 663 | [查看比价](https://aibj1.cc/products/facebook-account) · [`.md`](https://aibj1.cc/products/md/facebook-account) |
+| 邮箱 | **Outlook / Hotmail 邮箱** | ¥0.02 | ¥0.07 | 629 | [查看比价](https://aibj1.cc/products/email-outlook-account) · [`.md`](https://aibj1.cc/products/md/email-outlook-account) |
+| ChatGPT | **Codex 额度充值** | ¥68.80 | ¥72.93 | 625 | [查看比价](https://aibj1.cc/products/codex-credit) · [`.md`](https://aibj1.cc/products/md/codex-credit) |
+| 邮箱 | **Gmail / Google 邮箱** | ¥0.38 | ¥1.75 | 591 | [查看比价](https://aibj1.cc/products/email-gmail-account) · [`.md`](https://aibj1.cc/products/md/email-gmail-account) |
+| ChatGPT | **ChatGPT Team / Business** | ¥7.88 | ¥7.88 | 588 | [查看比价](https://aibj1.cc/products/chatgpt-business) · [`.md`](https://aibj1.cc/products/md/chatgpt-business) |
+| ChatGPT | **ChatGPT Pro 500刀档 代充** | ¥1600.00 | ¥1600.00 | 557 | [查看比价](https://aibj1.cc/products/chatgpt-pro-500) · [`.md`](https://aibj1.cc/products/md/chatgpt-pro-500) |
+| ChatGPT | **ChatGPT 普号** | ¥0.02 | ¥0.02 | 522 | [查看比价](https://aibj1.cc/products/chatgpt-account) · [`.md`](https://aibj1.cc/products/md/chatgpt-account) |
+| Gemini | **Gemini Pro 充值/开通** | ¥12.00 | ¥18.00 | 467 | [查看比价](https://aibj1.cc/products/gemini-pro) · [`.md`](https://aibj1.cc/products/md/gemini-pro) |
+| ChatGPT | **ChatGPT Go** | ¥27.50 | ¥27.50 | 364 | [查看比价](https://aibj1.cc/products/chatgpt-go) · [`.md`](https://aibj1.cc/products/md/chatgpt-go) |
+| 其他 | **Instagram / IG 账号** | ¥3.45 | ¥3.00 | 344 | [查看比价](https://aibj1.cc/products/instagram-account) · [`.md`](https://aibj1.cc/products/md/instagram-account) |
+| 接码 | **OpenAI / ChatGPT 接码** | ¥0.95 | ¥7.49 | 336 | [查看比价](https://aibj1.cc/products/chatgpt-access-service) · [`.md`](https://aibj1.cc/products/md/chatgpt-access-service) |
+| Gemini | **Google AI Ultra 5x** | ¥480.00 | ¥235.00 | 301 | [查看比价](https://aibj1.cc/products/gemini-ultra-5x) · [`.md`](https://aibj1.cc/products/md/gemini-ultra-5x) |
+| Claude | **Claude 普号 / 兑换号** | ¥1.70 | ¥1.00 | 292 | [查看比价](https://aibj1.cc/products/claude-account) · [`.md`](https://aibj1.cc/products/md/claude-account) |
+| Grok | **Grok Plus** | ¥30.44 | ¥30.44 | 274 | [查看比价](https://aibj1.cc/products/grok-plus) · [`.md`](https://aibj1.cc/products/md/grok-plus) |
+| 邮箱 | **其他邮箱** | ¥0.22 | ¥4.00 | 263 | [查看比价](https://aibj1.cc/products/email-other-account) · [`.md`](https://aibj1.cc/products/md/email-other-account) |
+| Gemini | **Google AI Ultra 20x** | ¥650.00 | ¥130.00 | 245 | [查看比价](https://aibj1.cc/products/gemini-ultra-20x) · [`.md`](https://aibj1.cc/products/md/gemini-ultra-20x) |
+| Grok | **Grok Premium** | ¥40.00 | ¥57.88 | 236 | [查看比价](https://aibj1.cc/products/grok-premium) · [`.md`](https://aibj1.cc/products/md/grok-premium) |
+| Claude | **Claude Pro 成品号** | ¥138.00 | ¥152.00 | 231 | [查看比价](https://aibj1.cc/products/claude-pro-month-account) · [`.md`](https://aibj1.cc/products/md/claude-pro-month-account) |
+| Gemini | **Gemini Pro 成品号** | ¥17.40 | ¥30.00 | 231 | [查看比价](https://aibj1.cc/products/gemini-pro-account) · [`.md`](https://aibj1.cc/products/md/gemini-pro-account) |
+| 其他 | **Dreamina / 即梦** | ¥31.00 | ¥90.00 | 208 | [查看比价](https://aibj1.cc/products/dreamina-account) · [`.md`](https://aibj1.cc/products/md/dreamina-account) |
+| Claude | **Claude Max 5x 代充** | ¥720.00 | ¥720.00 | 198 | [查看比价](https://aibj1.cc/products/claude-max-5x) · [`.md`](https://aibj1.cc/products/md/claude-max-5x) |
+| Grok | **Grok Ultra** | ¥350.00 | ¥638.00 | 179 | [查看比价](https://aibj1.cc/products/grok-ultra) · [`.md`](https://aibj1.cc/products/md/grok-ultra) |
+| 其他 | **X / 推特账号** | ¥9.08 | ¥20.68 | 178 | [查看比价](https://aibj1.cc/products/x-twitter-account) · [`.md`](https://aibj1.cc/products/md/x-twitter-account) |
+| 邮箱 | **iCloud 邮箱** | ¥0.02 | ¥0.02 | 172 | [查看比价](https://aibj1.cc/products/email-icloud-account) · [`.md`](https://aibj1.cc/products/md/email-icloud-account) |
+| Grok | **Grok Super** | ¥282.00 | ¥170.00 | 164 | [查看比价](https://aibj1.cc/products/grok-plan-super) · [`.md`](https://aibj1.cc/products/md/grok-plan-super) |
+| Claude | **Claude Max 20x 代充** | ¥1449.95 | ¥1449.95 | 160 | [查看比价](https://aibj1.cc/products/claude-pro-20x) · [`.md`](https://aibj1.cc/products/md/claude-pro-20x) |
+| Claude | **Claude Pro 代充** | ¥120.00 | ¥120.00 | 153 | [查看比价](https://aibj1.cc/products/claude-pro) · [`.md`](https://aibj1.cc/products/md/claude-pro) |
+| Gemini | **Gemini 普号 / 反重力资格号** | ¥17.49 | ¥14.00 | 152 | [查看比价](https://aibj1.cc/products/gemini-account) · [`.md`](https://aibj1.cc/products/md/gemini-account) |
+| 其他 | **CapCut 国际版账号 / Pro** | ¥2.50 | ¥2.50 | 122 | [查看比价](https://aibj1.cc/products/capcut-account) · [`.md`](https://aibj1.cc/products/md/capcut-account) |
 
 👉 查看全部 **50** 项有货商品实时报价：[https://aibj1.cc/products](https://aibj1.cc/products)
 
